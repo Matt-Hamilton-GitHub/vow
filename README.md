@@ -6,9 +6,8 @@ Vow is a privacy-first social network: every account is run by a real person, us
  
 > **Status:** pre-alpha. Phase 1 (Foundations) in progress. Nothing here is ready for real users yet.
  
-<!-- After CI is set up (ticket P1-09), replace <you> and uncomment:
-[![CI](https://github.com/<you>/vow/actions/workflows/ci.yml/badge.svg)](https://github.com/<you>/vow/actions/workflows/ci.yml)
--->
+[![CI](https://github.com/Matt-Hamilton-GitHub/vow/actions/workflows/ci.yml/badge.svg)](https://github.com/Matt-Hamilton-GitHub/vow/actions/workflows/ci.yml)
+
  
 ---
  
