@@ -124,9 +124,9 @@ vow/
 |---|---|
 | [`docs/PRD.md`](docs/PRD.md) | Product requirements: vows, users, features, policies, roadmap |
 | [`docs/DESIGN_DOC.md`](docs/DESIGN_DOC.md) | Technical design: architecture, security, data model, scaling path |
-| [`docs/DELIVERY_PLAN.md`](docs/DELIVERY_PLAN.md) | Step-by-step build plan: phases, tickets, concepts, tests |
-| [`docs/DECISIONS.md`](docs/DECISIONS.md) | Decision log |
-| [`docs/CHANGELOG.md`](docs/CHANGELOG.md) | Document change history |
+| [`docs/DELIVERY_PLAN.md`] | Step-by-step build plan: phases, tickets, concepts, tests |
+| [`docs/DECISIONS.md`] | Decision log |
+| [`docs/CHANGELOG.md`] | Document change history |
 | `docs/adr/` | Architecture decision records |
  
 ---
